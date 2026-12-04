@@ -1,8 +1,12 @@
 # Bakery Sales Analysis
 
 ## Objective
+    
 
 ## Deliverables
+1. Data Importation
+2. Preliminary Investigation
+3. Data Cleaning
 
 ## Dataset
 ### [Bakery Sales, Customer & Inventory Analytics Datas](https://www.kaggle.com/datasets/sdcloud/historical-bakery-sales-dataset)
