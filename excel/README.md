@@ -17,6 +17,6 @@
 Full Documentation: [Preliminary Investigation](Excel_Preliminary_Investigation.md)
 
 2. Dashboard
-![alt text](bakery_sales_profitability.png)
+![alt text](images/bakery_sales_profitability.png)
 
 Full Documentation: [Bakery Sales & Profitability](ExcelDashboard.md)

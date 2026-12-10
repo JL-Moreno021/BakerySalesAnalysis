@@ -25,12 +25,12 @@ Missing Values Count|Field|Non-Missing|Missing
 | |Festival|3315|16006
 | |Promotion Type|5495|13826
 
-![alt text](ValueCounts.png)
-![alt text](ValueCountsCombo.png)
+![alt text](images/ValueCounts.png)
+![alt text](images/ValueCountsCombo.png)
 
 Missing Values Validation|Column|Calculated Field|Count|
 ---|---|---|---
 | |Festival|No Festival ~ Promotion Type<hr>Promotion Type w/o Festival<hr>Total|12907<hr>3098<hr>16006
 | |Promotion Type|No Festival ~ Promotion Type<hr>Festival w/o Promotion Type<hr>Total|12907<hr>918<hr>13826
 
-![alt text](ValueCountsValidation.png)
+![alt text](images/ValueCountsValidation.png)

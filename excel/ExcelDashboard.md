@@ -1,5 +1,5 @@
 # Bakery Sales & Profitability Dashboard
-![alt text](bakery_sales_profitability.png)
+![alt text](images/bakery_sales_profitability.png)
 
     An excel dashboard highlighting the sales and profitability performance of the bakery. The dashboard includes KPIs, sales timeline, and product profitability with year and season filtering.
 
