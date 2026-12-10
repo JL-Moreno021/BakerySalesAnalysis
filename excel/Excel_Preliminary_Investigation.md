@@ -1,7 +1,7 @@
 # Excel Preliminary Investigation
     This section of the project focuses on analyzing and formatting data prior to conducting anaysis and visualizations
 
-## Objetive
+## Objective
 1. Data Investigation
 2. Data Cleaning
 
@@ -25,8 +25,12 @@ Missing Values Count|Field|Non-Missing|Missing
 | |Festival|3315|16006
 | |Promotion Type|5495|13826
 
+![alt text](ValueCounts.png)
+![alt text](ValueCountsCombo.png)
 
 Missing Values Validation|Column|Calculated Field|Count|
 ---|---|---|---
 | |Festival|No Festival ~ Promotion Type<hr>Promotion Type w/o Festival<hr>Total|12907<hr>3098<hr>16006
 | |Promotion Type|No Festival ~ Promotion Type<hr>Festival w/o Promotion Type<hr>Total|12907<hr>918<hr>13826
+
+![alt text](ValueCountsValidation.png)
